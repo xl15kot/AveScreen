@@ -43,6 +43,19 @@ pyinstaller --noconfirm --onefile --windowed --name AveScreen --icon icon.ico ma
 - `PyQt5`
 - `pynput`
 
+## Screenshots
+| Dark (RU) | Light (RU) |
+|---|---|
+| ![Main dark RU](screenshots/main_dark_ru.png) | ![Main light RU](screenshots/main_light_ru.png) |
+
+| Dark (EN) | Light (EN) |
+|---|---|
+| ![Main dark EN](screenshots/main_dark_en.png) | ![Main light EN](screenshots/main_light_en.png) |
+
+| Capture overlay |
+|---|
+| ![Capture overlay](screenshots/overlay_capture.png) |
+
 ---
 
 ## AveScreen

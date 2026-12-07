@@ -45,7 +45,7 @@ pyinstaller --noconfirm --onefile --windowed --name AveScreen --icon icon.ico ma
 
 ---
 
-## Русский
+## AveScreen
 Лёгкий инструмент для скриншотов. Версия 1.0
 
 ## Установка (Windows)

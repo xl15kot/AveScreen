@@ -1,13 +1,29 @@
 # AveScreen
 Lightweight screenshot tool. Version 1.0
 ```
-    _             ____                           
-   / \__   _____ / ___|  ___ _ __ ___  ___ _ __  
-  / _ \ \ / / _ \\___ \ / __| '__/ _ \/ _ \ '_ \ 
- / ___ \ V /  __/ ___) | (__| | |  __/  __/ | | |
-/_/   \_\_/ \___||____/ \___|_|  \___|\___|_| |_|
+ █████╗ ██╗   ██╗███████╗███████╗ ██████╗██████╗ ███████╗███████╗███╗   ██╗
+██╔══██╗██║   ██║██╔════╝██╔════╝██╔════╝██╔══██╗██╔════╝██╔════╝████╗  ██║
+███████║██║   ██║█████╗  ███████╗██║     ██████╔╝█████╗  █████╗  ██╔██╗ ██║
+██╔══██║╚██╗ ██╔╝██╔══╝  ╚════██║██║     ██╔══██╗██╔══╝  ██╔══╝  ██║╚██╗██║
+██║  ██║ ╚████╔╝ ███████╗███████║╚██████╗██║  ██║███████╗███████╗██║ ╚████║
+╚═╝  ╚═╝  ╚═══╝  ╚══════╝╚══════╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═══╝
 ```
-
+## Install (Windows)
+Download the latest `AveScreen.exe` from [Releases](https://github.com/xl15kot/AveScreen/releases) and run it.
+## Install (Linux, manual build)
+```bash
+git clone https://github.com/xl15kot/AveScreen.git
+cd AveScreen
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python main.py
+```
+To build a standalone binary on Linux:
+```bash
+pip install pyinstaller
+pyinstaller --noconfirm --onefile --windowed --name AveScreen --icon icon.ico main.py
+```
 ## Features
 - Area screenshot selection
 - Annotation tools: pen, arrow, rectangle, marker, blur, text
@@ -18,12 +34,24 @@ Lightweight screenshot tool. Version 1.0
 - Russian / English interface
 - Configurable save folder, notifications, autostart in tray
 
-## Install (Windows)
-Download the latest `AveScreen.exe` from [Releases](https://github.com/xl15kot/AveScreen/releases) and run it.
+## Hotkeys
+| Action | Default |
+|--------|---------|
+| Start screenshot | `Ctrl+Shift+A` |
 
-## Install (Linux, manual build)
-Linux version needs to be built manually on your PC:
+## Dependencies
+- `PyQt5`
+- `pynput`
 
+---
+
+## Русский
+Лёгкий инструмент для скриншотов. Версия 1.0
+
+## Установка (Windows)
+Скачайте последнюю версию `AveScreen.exe` из [Releases](https://github.com/xl15kot/AveScreen/releases) и запустите.
+
+## Установка (Linux, ручная сборка)
 ```bash
 git clone https://github.com/xl15kot/AveScreen.git
 cd AveScreen
@@ -32,19 +60,27 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python main.py
 ```
-
-To build a standalone binary on Linux (optional):
+Сборка standalone-бинарника на Linux:
 ```bash
 pip install pyinstaller
-pyinstaller --noconfirm --onefile --windowed --name AveScreen main.py
+pyinstaller --noconfirm --onefile --windowed --name AveScreen --icon icon.ico main.py
 ```
 
-## Hotkeys
-- `Ctrl+Shift+A` — start screenshot (default, can be changed in settings)
+## Возможности
+- Выделение области экрана
+- Инструменты аннотаций: карандаш, стрелка, прямоугольник, маркер, размытие, текст
+- Копирование в буфер обмена / сохранение в файл
+- Глобальная горячая клавиша для быстрого захвата
+- Работа в системном трее
+- Тема: светлая / тёмная / системная
+- Интерфейс: русский / английский
+- Настраиваемая папка сохранения, уведомления, запуск в трее
 
-## Dependencies
+## Горячие клавиши
+| Действие | По умолчанию |
+|----------|--------------|
+| Сделать скриншот | `Ctrl+Shift+A` |
+
+## Зависимости
 - `PyQt5`
-- `pynput` (for global hotkeys)
-
-## Screenshot
-> Add screenshots here.
+- `pynput`
